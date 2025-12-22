@@ -12,6 +12,15 @@
 # Go workspace file
 go.work
 
+# Java and Gradle
+.gradle/
+build/
+out/
+bin/
+*.class
+*.jar
+
+
 # Go build and test cache
 .go/
 
